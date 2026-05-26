@@ -9,6 +9,7 @@ export function createBoard(): Cell[] {
 }
 
 export function findLandingRow(board: Cell[], col: number): number | null {
+  if (col < 0 || col >= COLS) return null;
   for (let row = ROWS - 1; row >= 0; row--) {
     if (board[row * COLS + col] === null) return row;
   }
@@ -31,6 +32,7 @@ export function checkWin(
   for (const [dr, dc] of directions) {
     const cells: number[] = [row * COLS + col];
 
+    // 3 steps each way covers all possible 4-in-a-row runs on a 6x7 board
     for (const sign of [1, -1] as const) {
       for (let i = 1; i < 4; i++) {
         const r = row + sign * dr * i;
