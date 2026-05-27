@@ -1,7 +1,7 @@
 import { ChevronDown } from "lucide-react";
 import { GameCell } from "./GameCell";
 import { GamePiece } from "./GamePiece";
-import { ROWS, COLS } from "../lib/gameLogic";
+import { COLS } from "../lib/gameLogic";
 import type { Cell, Player } from "../lib/gameLogic";
 
 interface GameBoardProps {
