@@ -1,10 +1,10 @@
-import { GamePiece } from "../components/GamePiece";
+import { PlayerCard } from "../components/PlayerCard";
 
 export default function Game() {
   return (
-    <div className="flex gap-4 p-8">
-      <div className="w-16 h-16"><GamePiece player="capy" /></div>
-      <div className="w-16 h-16"><GamePiece player="corgi" /></div>
+    <div className="flex gap-8 p-8">
+      <PlayerCard player="capy" isActive={true} />
+      <PlayerCard player="corgi" isActive={false} />
     </div>
   );
 }
