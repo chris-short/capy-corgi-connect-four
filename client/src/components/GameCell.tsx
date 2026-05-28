@@ -19,7 +19,6 @@ export function GameCell({ cell, isWinning, row, col }: GameCellProps) {
   return (
     <div
       aria-label={ariaLabel}
-      role="gridcell"
       className={cn(
         "rounded-full aspect-square flex items-center justify-center overflow-hidden transition-all duration-200",
         !cell && "bg-slate-800",
