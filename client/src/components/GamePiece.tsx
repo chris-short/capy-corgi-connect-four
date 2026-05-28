@@ -29,7 +29,7 @@ export function GamePiece({ player, animate = true }: GamePieceProps) {
         <img
           src={src}
           alt={alt}
-          className="w-full h-full object-contain"
+          className={isCapy ? "w-[72%] h-[72%] object-contain" : "w-full h-full object-contain"}
           onError={() => setImgError(true)}
         />
       )}
